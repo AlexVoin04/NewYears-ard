@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Исходные файлы">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Шейдеры">
+      <UniqueIdentifier>{8D2F1C50-43D0-4A42-9A25-3B9C10C93B01}</UniqueIdentifier>
+      <Extensions>vs;fs;glsl</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="assets.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="config.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="environment.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="main.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="particles.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="renderer.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="tree.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="assets.c">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="environment.c">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="main.c">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="particles.c">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="renderer.c">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="tree.c">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="shaders\bloom_blur.fs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\bloom_prefilter.fs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\ornament.fs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\ornament.vs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\particle.fs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\particle.vs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\postprocess.fs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\sky.fs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\sky.vs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\snow_ground.fs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\snow_ground.vs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\star.fs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\star.vs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\text_gradient.fs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\tree.fs">
+      <Filter>Шейдеры</Filter>
+    </None>
+    <None Include="shaders\tree.vs">
+      <Filter>Шейдеры</Filter>
+    </None>
+  </ItemGroup>
+</Project>
